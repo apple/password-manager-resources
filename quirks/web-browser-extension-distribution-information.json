@@ -1588,6 +1588,23 @@
             "supported_store_identifiers": [
                 1
             ]
+        },
+        {
+            "long_name": "Arx",
+            "short_name": "Arx",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "dev.capturecontext.arx",
+                    "code_signing_identifier": "dev.capturecontext.arx",
+                    "code_signing_team_identifier": "2G6994VMW4"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
         }
     ]
 }
