@@ -1658,6 +1658,23 @@
             "supported_store_identifiers": [
 
             ]
+        },
+        {
+            "long_name": "Dew",
+            "short_name": "Dew",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.dewbrowser.macos",
+                    "code_signing_identifier": "com.dewbrowser.macos",
+                    "code_signing_team_identifier": "KCPV2SWSWP"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
         }
     ]
 }
