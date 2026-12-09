@@ -1692,6 +1692,23 @@
             "supported_store_identifiers": [
                 1
             ]
+        },
+        {
+            "long_name": "Wren Browser",
+            "short_name": "Wren",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "dev.multibox.wren",
+                    "code_signing_identifier": "dev.multibox.wren",
+                    "code_signing_team_identifier": "LP64XSF5PS"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
         }
     ]
 }
