@@ -1709,6 +1709,23 @@
             "supported_store_identifiers": [
                 1
             ]
+        },
+        {
+            "long_name": "Melon",
+            "short_name": "Melon",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "surf.melon.browser",
+                    "code_signing_identifier": "surf.melon.browser",
+                    "code_signing_team_identifier": "XVSWBMK947"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
         }
     ]
 }
