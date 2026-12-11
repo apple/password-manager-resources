@@ -1709,6 +1709,24 @@
             "supported_store_identifiers": [
                 1
             ]
+        },
+        {
+            "long_name": "Sintra Browser",
+            "short_name": "Sintra",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "space.sintra.SintraBrowser",
+                    "code_signing_identifier": "space.sintra.SintraBrowser",
+                    "code_signing_team_identifier": "846Q9P34LY"
+                }
+            },
+            "supported_store_identifiers": [
+                1,
+                3
+            ]
         }
     ]
 }
