@@ -1709,6 +1709,24 @@
             "supported_store_identifiers": [
                 1
             ]
+        },
+        {
+            "long_name": "Satel Lite Browser",
+            "short_name": "Satel Lite",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "dev.jinjiang.satellite",
+                    "code_signing_identifier": "dev.jinjiang.satellite",
+                    "code_signing_team_identifier": "MVYWMWP49V",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Satel Lite/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
         }
     ]
 }
