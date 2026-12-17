@@ -1745,6 +1745,24 @@
                 1,
                 3
             ]
+        },
+        {
+            "long_name": "Columbus",
+            "short_name": "Columbus",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "app.getcolumbus.Columbus",
+                    "code_signing_identifier": "app.getcolumbus.Columbus",
+                    "code_signing_team_identifier": "RAP64B837Q"
+                }
+            },
+            "supported_store_identifiers": [
+                1,
+                3
+            ]
         }
     ]
 }
