@@ -16,249 +16,102 @@
             "identifier": 3
         },
         {
-            "name": "Opera Browser Add-ons",
-            "url": "https://addons.opera.com",
-            "identifier": 4
-        },
-        {
             "name": "Mac App Store",
             "url": "itms-apps://safariExtensions",
             "identifier": 5
+        },
+        {
+            "name": "Opera Browser Add-ons",
+            "url": "https://addons.opera.com",
+            "identifier": 4
         }
     ],
     "web_browsers": [
         {
-            "long_name": "Google Chrome",
-            "short_name": "Chrome",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.google.Chrome",
-                    "code_signing_identifier": "com.google.Chrome",
-                    "code_signing_team_identifier": "EQHXZ8M8AV",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Google/Chrome/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Google Chrome Beta",
-            "short_name": "Chrome Beta",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.google.Chrome.beta",
-                    "code_signing_identifier": "com.google.Chrome.beta",
-                    "code_signing_team_identifier": "EQHXZ8M8AV",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Google/Chrome Beta/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Google Chrome Dev",
-            "short_name": "Chrome Dev",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.google.Chrome.dev",
-                    "code_signing_identifier": "com.google.Chrome.dev",
-                    "code_signing_team_identifier": "EQHXZ8M8AV",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Google/Chrome Dev/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Google Chrome Canary",
-            "short_name": "Chrome Canary",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.google.Chrome.canary",
-                    "code_signing_identifier": "com.google.Chrome.canary",
-                    "code_signing_team_identifier": "EQHXZ8M8AV",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Google/Chrome Canary/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Microsoft Edge",
-            "short_name": "Edge",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.microsoft.edgemac",
-                    "code_signing_identifier": "com.microsoft.edgemac",
-                    "code_signing_team_identifier": "UBF8T346G9",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Microsoft Edge/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                2
-            ]
-        },
-        {
-            "long_name": "Microsoft Edge Beta",
-            "short_name": "Edge Beta",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.microsoft.edgemac.Beta",
-                    "code_signing_identifier": "com.microsoft.edgemac.Beta",
-                    "code_signing_team_identifier": "UBF8T346G9",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Microsoft Edge Beta/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                2
-            ]
-        },
-        {
-            "long_name": "Microsoft Edge Dev",
-            "short_name": "Edge Dev",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.microsoft.edgemac.Dev",
-                    "code_signing_identifier": "com.microsoft.edgemac.Dev",
-                    "code_signing_team_identifier": "UBF8T346G9",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Microsoft Edge Dev/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                2
-            ]
-        },
-        {
-            "long_name": "Microsoft Edge Canary",
-            "short_name": "Edge Canary",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.microsoft.edgemac.Canary",
-                    "code_signing_identifier": "com.microsoft.edgemac.Canary",
-                    "code_signing_team_identifier": "UBF8T346G9",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Microsoft Edge Canary/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                2
-            ]
-        },
-        {
-            "long_name": "Mozilla Firefox",
-            "short_name": "Firefox",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "org.mozilla.firefox",
-                    "code_signing_identifier": "org.mozilla.firefox",
-                    "code_signing_team_identifier": "43AQ936H96"
-                }
-            },
-            "supported_store_identifiers": [
-                3
-            ]
-        },
-        {
-            "long_name": "Mozilla Firefox Developer Edition",
-            "short_name": "Firefox Developer Edition",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "org.mozilla.firefoxdeveloperedition",
-                    "code_signing_identifier": "org.mozilla.firefoxdeveloperedition",
-                    "code_signing_team_identifier": "43AQ936H96"
-                }
-            },
-            "supported_store_identifiers": [
-                3
-            ]
-        },
-        {
-            "long_name": "Mozilla Firefox Nightly",
-            "short_name": "Firefox Nightly",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "org.mozilla.nightly",
-                    "code_signing_identifier": "org.mozilla.nightly",
-                    "code_signing_team_identifier": "43AQ936H96"
-                }
-            },
-            "supported_store_identifiers": [
-                3
-            ]
-        },
-        {
-            "long_name": "LibreWolf",
-            "short_name": "LibreWolf",
+            "long_name": "Ace",
+            "short_name": "Ace",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "net.librewolf.librewolf",
-                    "code_signing_identifier": "net.librewolf.librewolf",
-                    "code_signing_team_identifier": "2S5C46ZFKS"
+                    "bundle_identifier": "org.ace.Ace",
+                    "code_signing_identifier": "org.ace.Ace",
+                    "code_signing_team_identifier": "A7UW8WWF8H",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Ace/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
-                3
+                1
+            ]
+        },
+        {
+            "long_name": "Aether",
+            "short_name": "Aether",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.alvinyeboah.Aether",
+                    "code_signing_identifier": "com.alvinyeboah.Aether",
+                    "code_signing_team_identifier": "MZM9W85QWW"
+                }
+            },
+            "supported_store_identifiers": [
+
+            ]
+        },
+        {
+            "long_name": "Apara Browser",
+            "short_name": "Apara",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.apara.browser",
+                    "code_signing_identifier": "com.apara.browser",
+                    "code_signing_team_identifier": "KFCTR2U63S",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Apara Browser/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Apple Safari",
+            "short_name": "Safari",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.apple.Safari",
+                    "code_signing_identifier": "com.apple.Safari",
+                    "code_signing_team_identifier": ""
+                }
+            },
+            "supported_store_identifiers": [
+                5
+            ]
+        },
+        {
+            "long_name": "Apple Safari Technology Preview",
+            "short_name": "Safari Technology Preview",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.apple.SafariTechnologyPreview",
+                    "code_signing_identifier": "com.apple.SafariTechnologyPreview",
+                    "code_signing_team_identifier": ""
+                }
+            },
+            "supported_store_identifiers": [
+                5
             ]
         },
         {
@@ -280,17 +133,123 @@
             ]
         },
         {
-            "long_name": "Dia",
-            "short_name": "Dia",
+            "long_name": "Arch",
+            "short_name": "Arch",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "company.thebrowser.dia",
-                    "code_signing_identifier": "company.thebrowser.dia",
-                    "code_signing_team_identifier": "S6N382Y83G",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Dia/User Data/Default/Extensions"
+                    "bundle_identifier": "xyz.taeyoon.arch",
+                    "code_signing_identifier": "xyz.taeyoon.arch",
+                    "code_signing_team_identifier": "877MTHCKJX"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Ardia",
+            "short_name": "Ardia",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.ardia.browser",
+                    "code_signing_identifier": "com.ardia.browser",
+                    "code_signing_team_identifier": "U5L5T3NGVV",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.ardia.browser/Chromium/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Arx",
+            "short_name": "Arx",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "dev.capturecontext.arx",
+                    "code_signing_identifier": "dev.capturecontext.arx",
+                    "code_signing_team_identifier": "2G6994VMW4"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Avast Secure Browser",
+            "short_name": "Avast Secure Browser",
+            "supported_platforms": [
+                "Mac",
+                "Windows"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.avast.browser",
+                    "code_signing_identifier": "com.avast.browser",
+                    "code_signing_team_identifier": "6H4HRTU5E3"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "AVG Secure Browser",
+            "short_name": "AVG Secure Browser",
+            "supported_platforms": [
+                "Mac",
+                "Windows"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.avg.browser",
+                    "code_signing_identifier": "com.avg.browser",
+                    "code_signing_team_identifier": "XSJ59WMJBM"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Avira Secure Browser",
+            "short_name": "Avira Secure Browser",
+            "supported_platforms": [
+                "Mac",
+                "Windows"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.avira.browser",
+                    "code_signing_identifier": "com.avira.browser",
+                    "code_signing_team_identifier": "8DP7YP837J"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Bowser",
+            "short_name": "Bowser",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "me.bnfy.bowser",
+                    "code_signing_identifier": "me.bnfy.bowser",
+                    "code_signing_team_identifier": "XYGUCY4498",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Bowser/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -388,17 +347,18 @@
             ]
         },
         {
-            "long_name": "Vivaldi",
-            "short_name": "Vivaldi",
+            "long_name": "ChatGPT Atlas",
+            "short_name": "ChatGPT Atlas",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.vivaldi.Vivaldi",
-                    "code_signing_identifier": "com.vivaldi.Vivaldi",
-                    "code_signing_team_identifier": "4XF3XNRN6Y",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Vivaldi/Default/Extensions"
+                    "bundle_identifier": "com.openai.atlas",
+                    "code_signing_identifier": "com.openai.atlas",
+                    "code_signing_team_identifier": "2DC432GLL2",
+                    "extension_native_messaging_process_bundle_identifier": "com.openai.atlas.web",
+                    "extension_native_messaging_process_code_signing_identifier": "com.openai.atlas.web"
                 }
             },
             "supported_store_identifiers": [
@@ -406,17 +366,16 @@
             ]
         },
         {
-            "long_name": "Vivaldi Snapshot",
-            "short_name": "Vivaldi Snapshot",
+            "long_name": "Cobble",
+            "short_name": "Cobble",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.vivaldi.Vivaldi.snapshot",
-                    "code_signing_identifier": "com.vivaldi.Vivaldi.snapshot",
-                    "code_signing_team_identifier": "4XF3XNRN6Y",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Vivaldi Snapshot/Default/Extensions"
+                    "bundle_identifier": "com.ignacio.cobble",
+                    "code_signing_identifier": "com.ignacio.cobble",
+                    "code_signing_team_identifier": "KNMMQQRY56"
                 }
             },
             "supported_store_identifiers": [
@@ -424,28 +383,8 @@
             ]
         },
         {
-            "long_name": "Helium",
-            "short_name": "Helium",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "net.imput.helium",
-                    "code_signing_identifier": "net.imput.helium",
-                    "code_signing_team_identifier": "S4Q33XPHB4",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/net.imput.helium/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1,
-                2,
-                4
-            ]
-        },
-        {
-            "long_name": "Opera",
-            "short_name": "Opera",
+            "long_name": "CocCoc Browser",
+            "short_name": "CocCoc",
             "supported_platforms": [
                 "Mac",
                 "Windows",
@@ -453,281 +392,28 @@
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.operasoftware.Opera",
-                    "code_signing_identifier": "com.operasoftware.Opera",
-                    "code_signing_team_identifier": "A2P9LX4JPN",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.Opera/Default/Extensions"
+                    "bundle_identifier": "com.coccoc.Coccoc",
+                    "code_signing_identifier": "com.coccoc.Coccoc",
+                    "code_signing_team_identifier": "477H9TWJ76",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/CocCoc/Browser/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
-                4,
                 1
             ]
         },
         {
-            "long_name": "Opera GX",
-            "short_name": "Opera GX",
-            "supported_platforms": [
-                "Mac",
-                "Windows"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.operasoftware.OperaGX",
-                    "code_signing_identifier": "com.operasoftware.OperaGX",
-                    "code_signing_team_identifier": "A2P9LX4JPN",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaGX/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                4,
-                1
-            ]
-        },
-        {
-            "long_name": "Opera Air",
-            "short_name": "Opera Air",
-            "supported_platforms": [
-                "Mac",
-                "Windows"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.operasoftware.OperaAir",
-                    "code_signing_identifier": "com.operasoftware.OperaAir",
-                    "code_signing_team_identifier": "A2P9LX4JPN",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaAir/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                4,
-                1
-            ]
-        },
-        {
-            "long_name": "Opera Beta",
-            "short_name": "Opera Beta",
-            "supported_platforms": [
-                "Mac",
-                "Windows"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.operasoftware.OperaNext",
-                    "code_signing_identifier": "com.operasoftware.OperaNext",
-                    "code_signing_team_identifier": "A2P9LX4JPN",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaNext/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                4,
-                1
-            ]
-        },
-        {
-            "long_name": "Opera Developer",
-            "short_name": "Opera Developer",
-            "supported_platforms": [
-                "Mac",
-                "Windows"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.operasoftware.OperaDeveloper",
-                    "code_signing_identifier": "com.operasoftware.OperaDeveloper",
-                    "code_signing_team_identifier": "A2P9LX4JPN",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaDeveloper/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                4,
-                1
-            ]
-        },
-        {
-            "long_name": "Opera Neon",
-            "short_name": "Opera Neon",
-            "supported_platforms": [
-                "Mac",
-                "Windows"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.operasoftware.OperaNeon",
-                    "code_signing_identifier": "com.operasoftware.OperaNeon",
-                    "code_signing_team_identifier": "A2P9LX4JPN",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaNeon/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                4,
-                1
-            ]
-        },
-        {
-            "long_name": "Opera Neon Developer",
-            "short_name": "Opera Neon Developer",
-            "supported_platforms": [
-                "Mac",
-                "Windows"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.operasoftware.OperaNeonDeveloper",
-                    "code_signing_identifier": "com.operasoftware.OperaNeonDeveloper",
-                    "code_signing_team_identifier": "A2P9LX4JPN",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaNeonDeveloper/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                4,
-                1
-            ]
-        },
-        {
-            "long_name": "Apple Safari",
-            "short_name": "Safari",
+            "long_name": "Comet",
+            "short_name": "Comet",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.apple.Safari",
-                    "code_signing_identifier": "com.apple.Safari",
-                    "code_signing_team_identifier": ""
-                }
-            },
-            "supported_store_identifiers": [
-                5
-            ]
-        },
-        {
-            "long_name": "Apple Safari Technology Preview",
-            "short_name": "Safari Technology Preview",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.apple.SafariTechnologyPreview",
-                    "code_signing_identifier": "com.apple.SafariTechnologyPreview",
-                    "code_signing_team_identifier": ""
-                }
-            },
-            "supported_store_identifiers": [
-                5
-            ]
-        },
-        {
-            "long_name": "Orion Browser by Kagi",
-            "short_name": "Orion",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.kagi.kagimacOS",
-                    "code_signing_identifier": "com.kagi.kagimacOS",
-                    "code_signing_team_identifier": "TFVG979488",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Orion/Defaults/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1,
-                3
-            ]
-        },
-        {
-            "long_name": "Orion Browser by Kagi Release Candidate",
-            "short_name": "Orion RC",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.kagi.kagimacOS.RC",
-                    "code_signing_identifier": "com.kagi.kagimacOS.RC",
-                    "code_signing_team_identifier": "TFVG979488",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Orion RC/Defaults/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1,
-                3
-            ]
-        },
-        {
-            "long_name": "ungoogled-chromium",
-            "short_name": "ungoogled-chromium",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "org.chromium.Chromium",
-                    "code_signing_identifier": "io.ungoogled-software.ungoogled-chromium",
-                    "code_signing_team_identifier": "B9A88FL5XJ",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Chromium/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1,
-                2,
-                4
-            ]
-        },
-        {
-            "long_name": "Zen Browser",
-            "short_name": "Zen",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "app.zen-browser.zen",
-                    "code_signing_identifier": "app.zen-browser.zen",
-                    "code_signing_team_identifier": "9V5K9TP787"
-                }
-            },
-            "supported_store_identifiers": [
-                3
-            ]
-        },
-        {
-            "long_name": "ODIN Browser",
-            "short_name": "ODIN",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "systems.acon.odin.browser",
-                    "code_signing_identifier": "systems.acon.odin.browser",
-                    "code_signing_team_identifier": "P37H8YFS4S"
-                }
-            },
-            "supported_store_identifiers": [
-                3
-            ]
-        },
-        {
-            "long_name": "Wavebox",
-            "short_name": "Wavebox",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.bookry.wavebox",
-                    "code_signing_identifier": "com.bookry.wavebox",
-                    "code_signing_team_identifier": "4259LE8SU5",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/WaveboxApp/Default/Extensions"
+                    "bundle_identifier": "ai.perplexity.comet",
+                    "code_signing_identifier": "ai.perplexity.comet",
+                    "code_signing_team_identifier": "7S8W4W365S",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Comet/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -735,17 +421,17 @@
             ]
         },
         {
-            "long_name": "Quark",
-            "short_name": "Quark",
+            "long_name": "Comet Beta",
+            "short_name": "Comet Beta",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.quark.desktop",
-                    "code_signing_identifier": "com.quark.desktop",
-                    "code_signing_team_identifier": "6TFXDT6MK5",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Quark/Default/Extensions"
+                    "bundle_identifier": "ai.perplexity.comet-beta",
+                    "code_signing_identifier": "ai.perplexity.comet-beta",
+                    "code_signing_team_identifier": "7S8W4W365S",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Comet Beta/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -753,17 +439,88 @@
             ]
         },
         {
-            "long_name": "Naver Whale",
-            "short_name": "Whale",
+            "long_name": "Comet Canary",
+            "short_name": "Comet Canary",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.naver.Whale",
-                    "code_signing_identifier": "com.naver.Whale",
-                    "code_signing_team_identifier": "K9UP278937",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Naver/Whale/Default/Extensions"
+                    "bundle_identifier": "ai.perplexity.comet-canary",
+                    "code_signing_identifier": "ai.perplexity.comet-canary",
+                    "code_signing_team_identifier": "7S8W4W365S",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Comet Canary/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Comet Dev",
+            "short_name": "Comet Dev",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "ai.perplexity.comet-dev",
+                    "code_signing_identifier": "ai.perplexity.comet-dev",
+                    "code_signing_team_identifier": "7S8W4W365S",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Comet Dev/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Cra",
+            "short_name": "Cra",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "dk.kildahl.cra",
+                    "code_signing_identifier": "dk.kildahl.cra",
+                    "code_signing_team_identifier": "673A7J2J54",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Cra/Chromium/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Dew",
+            "short_name": "Dew",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.dewbrowser.macos",
+                    "code_signing_identifier": "com.dewbrowser.macos",
+                    "code_signing_team_identifier": "KCPV2SWSWP"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Dia",
+            "short_name": "Dia",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "company.thebrowser.dia",
+                    "code_signing_identifier": "company.thebrowser.dia",
+                    "code_signing_team_identifier": "S6N382Y83G",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Dia/User Data/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -788,8 +545,27 @@
             ]
         },
         {
-            "long_name": "Tencent QQ Browser",
-            "short_name": "QQ Browser",
+            "long_name": "Ecosia Browser",
+            "short_name": "Ecosia",
+            "supported_platforms": [
+                "Mac",
+                "Windows"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "org.ecosia.browser",
+                    "code_signing_identifier": "org.ecosia.browser",
+                    "code_signing_team_identifier": "33YMRSYD2L",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/EcosiaBrowser/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Flow Browser",
+            "short_name": "Flow",
             "supported_platforms": [
                 "Mac",
                 "Windows",
@@ -797,13 +573,133 @@
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.tencent.qqbrowserappmac",
-                    "code_signing_identifier": "com.tencent.qqbrowserappmac",
-                    "code_signing_team_identifier": "88L2Q4487U"
+                    "bundle_identifier": "dev.iamevan.flow",
+                    "code_signing_identifier": "dev.iamevan.flow",
+                    "code_signing_team_identifier": "LP64XSF5PS",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Flow/Profiles/main/Extensions/crx"
                 }
             },
             "supported_store_identifiers": [
                 1
+            ]
+        },
+        {
+            "long_name": "Glide Browser",
+            "short_name": "Glide",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "app.glide-browser.glide",
+                    "code_signing_identifier": "app.glide-browser.glide",
+                    "code_signing_team_identifier": "M3M9SSHSKB"
+                }
+            },
+            "supported_store_identifiers": [
+                3
+            ]
+        },
+        {
+            "long_name": "Google Chrome",
+            "short_name": "Chrome",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.google.Chrome",
+                    "code_signing_identifier": "com.google.Chrome",
+                    "code_signing_team_identifier": "EQHXZ8M8AV",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Google/Chrome/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Google Chrome Beta",
+            "short_name": "Chrome Beta",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.google.Chrome.beta",
+                    "code_signing_identifier": "com.google.Chrome.beta",
+                    "code_signing_team_identifier": "EQHXZ8M8AV",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Google/Chrome Beta/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Google Chrome Canary",
+            "short_name": "Chrome Canary",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.google.Chrome.canary",
+                    "code_signing_identifier": "com.google.Chrome.canary",
+                    "code_signing_team_identifier": "EQHXZ8M8AV",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Google/Chrome Canary/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Google Chrome Dev",
+            "short_name": "Chrome Dev",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.google.Chrome.dev",
+                    "code_signing_identifier": "com.google.Chrome.dev",
+                    "code_signing_team_identifier": "EQHXZ8M8AV",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Google/Chrome Dev/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Helium",
+            "short_name": "Helium",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "net.imput.helium",
+                    "code_signing_identifier": "net.imput.helium",
+                    "code_signing_team_identifier": "S4Q33XPHB4",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/net.imput.helium/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1,
+                2,
+                4
             ]
         },
         {
@@ -887,29 +783,80 @@
             ]
         },
         {
-            "long_name": "Yandex Browser",
-            "short_name": "Yandex Browser",
+            "long_name": "Kumo",
+            "short_name": "Kumo",
             "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
+                "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "ru.yandex.desktop.yandex-browser",
-                    "code_signing_identifier": "ru.yandex.desktop.yandex-browser",
-                    "code_signing_team_identifier": "477EAT77S3",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Yandex/YandexBrowser/Default/Extensions"
+                    "bundle_identifier": "app.kumo.browser",
+                    "code_signing_identifier": "app.kumo.browser",
+                    "code_signing_team_identifier": "PV65ZWXCWX",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Kumo/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "LibreWolf",
+            "short_name": "LibreWolf",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "net.librewolf.librewolf",
+                    "code_signing_identifier": "net.librewolf.librewolf",
+                    "code_signing_team_identifier": "2S5C46ZFKS"
+                }
+            },
+            "supported_store_identifiers": [
+                3
+            ]
+        },
+        {
+            "long_name": "Linen Browser",
+            "short_name": "Linen",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.kavoye.Linen",
+                    "code_signing_identifier": "com.kavoye.Linen",
+                    "code_signing_team_identifier": "T8677WC8DG",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Linen/Extensions"
                 }
             },
             "supported_store_identifiers": [
                 1,
-                4
+                3
             ]
         },
         {
-            "long_name": "Yandex Browser Beta",
-            "short_name": "Yandex Browser Beta",
+            "long_name": "Lunar Eclipse",
+            "short_name": "Lunar Eclipse",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.danielhanna.TabCurrent",
+                    "code_signing_identifier": "com.danielhanna.TabCurrent",
+                    "code_signing_team_identifier": "649AB9DG84",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/TabCurrent/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Microsoft Edge",
+            "short_name": "Edge",
             "supported_platforms": [
                 "Mac",
                 "Windows",
@@ -917,20 +864,19 @@
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "ru.yandex.desktop.yandex-browser",
-                    "code_signing_identifier": "ru.yandex.desktop.yandex-browser",
-                    "code_signing_team_identifier": "477EAT77S3",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Yandex/YandexBrowser/Default/Extensions"
+                    "bundle_identifier": "com.microsoft.edgemac",
+                    "code_signing_identifier": "com.microsoft.edgemac",
+                    "code_signing_team_identifier": "UBF8T346G9",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Microsoft Edge/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
-                1,
-                4
+                2
             ]
         },
         {
-            "long_name": "Yandex Browser Dev",
-            "short_name": "Yandex Browser Dev",
+            "long_name": "Microsoft Edge Beta",
+            "short_name": "Edge Beta",
             "supported_platforms": [
                 "Mac",
                 "Windows",
@@ -938,20 +884,19 @@
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "ru.yandex.desktop.yandex-browser",
-                    "code_signing_identifier": "ru.yandex.desktop.yandex-browser",
-                    "code_signing_team_identifier": "477EAT77S3",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Yandex/YandexBrowser Dev/Default/Extensions"
+                    "bundle_identifier": "com.microsoft.edgemac.Beta",
+                    "code_signing_identifier": "com.microsoft.edgemac.Beta",
+                    "code_signing_team_identifier": "UBF8T346G9",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Microsoft Edge Beta/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
-                1,
-                4
+                2
             ]
         },
         {
-            "long_name": "Yandex Browser Canary",
-            "short_name": "Yandex Browser Canary",
+            "long_name": "Microsoft Edge Canary",
+            "short_name": "Edge Canary",
             "supported_platforms": [
                 "Mac",
                 "Windows",
@@ -959,92 +904,19 @@
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "ru.yandex.desktop.yandex-browser",
-                    "code_signing_identifier": "ru.yandex.desktop.yandex-browser",
-                    "code_signing_team_identifier": "477EAT77S3",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Yandex/YandexBrowser SxS/Default/Extensions"
+                    "bundle_identifier": "com.microsoft.edgemac.Canary",
+                    "code_signing_identifier": "com.microsoft.edgemac.Canary",
+                    "code_signing_team_identifier": "UBF8T346G9",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Microsoft Edge Canary/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
-                1,
-                4
+                2
             ]
         },
         {
-            "long_name": "Comet",
-            "short_name": "Comet",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "ai.perplexity.comet",
-                    "code_signing_identifier": "ai.perplexity.comet",
-                    "code_signing_team_identifier": "7S8W4W365S",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Comet/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Comet Beta",
-            "short_name": "Comet Beta",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "ai.perplexity.comet-beta",
-                    "code_signing_identifier": "ai.perplexity.comet-beta",
-                    "code_signing_team_identifier": "7S8W4W365S",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Comet Beta/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Comet Canary",
-            "short_name": "Comet Canary",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "ai.perplexity.comet-canary",
-                    "code_signing_identifier": "ai.perplexity.comet-canary",
-                    "code_signing_team_identifier": "7S8W4W365S",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Comet Canary/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Comet Dev",
-            "short_name": "Comet Dev",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "ai.perplexity.comet-dev",
-                    "code_signing_identifier": "ai.perplexity.comet-dev",
-                    "code_signing_team_identifier": "7S8W4W365S",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Comet Dev/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "CocCoc Browser",
-            "short_name": "CocCoc",
+            "long_name": "Microsoft Edge Dev",
+            "short_name": "Edge Dev",
             "supported_platforms": [
                 "Mac",
                 "Windows",
@@ -1052,29 +924,85 @@
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.coccoc.Coccoc",
-                    "code_signing_identifier": "com.coccoc.Coccoc",
-                    "code_signing_team_identifier": "477H9TWJ76",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/CocCoc/Browser/Default/Extensions"
+                    "bundle_identifier": "com.microsoft.edgemac.Dev",
+                    "code_signing_identifier": "com.microsoft.edgemac.Dev",
+                    "code_signing_team_identifier": "UBF8T346G9",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Microsoft Edge Dev/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
-                1
+                2
             ]
         },
         {
-            "long_name": "ChatGPT Atlas",
-            "short_name": "ChatGPT Atlas",
+            "long_name": "Mozilla Firefox",
+            "short_name": "Firefox",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "org.mozilla.firefox",
+                    "code_signing_identifier": "org.mozilla.firefox",
+                    "code_signing_team_identifier": "43AQ936H96"
+                }
+            },
+            "supported_store_identifiers": [
+                3
+            ]
+        },
+        {
+            "long_name": "Mozilla Firefox Developer Edition",
+            "short_name": "Firefox Developer Edition",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "org.mozilla.firefoxdeveloperedition",
+                    "code_signing_identifier": "org.mozilla.firefoxdeveloperedition",
+                    "code_signing_team_identifier": "43AQ936H96"
+                }
+            },
+            "supported_store_identifiers": [
+                3
+            ]
+        },
+        {
+            "long_name": "Mozilla Firefox Nightly",
+            "short_name": "Firefox Nightly",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "org.mozilla.nightly",
+                    "code_signing_identifier": "org.mozilla.nightly",
+                    "code_signing_team_identifier": "43AQ936H96"
+                }
+            },
+            "supported_store_identifiers": [
+                3
+            ]
+        },
+        {
+            "long_name": "Naver Whale",
+            "short_name": "Whale",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.openai.atlas",
-                    "code_signing_identifier": "com.openai.atlas",
-                    "code_signing_team_identifier": "2DC432GLL2",
-                    "extension_native_messaging_process_bundle_identifier": "com.openai.atlas.web",
-                    "extension_native_messaging_process_code_signing_identifier": "com.openai.atlas.web"
+                    "bundle_identifier": "com.naver.Whale",
+                    "code_signing_identifier": "com.naver.Whale",
+                    "code_signing_team_identifier": "K9UP278937",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Naver/Whale/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -1118,71 +1046,16 @@
             ]
         },
         {
-            "long_name": "Avast Secure Browser",
-            "short_name": "Avast Secure Browser",
+            "long_name": "ODIN Browser",
+            "short_name": "ODIN",
             "supported_platforms": [
-                "Mac",
-                "Windows"
+                "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.avast.browser",
-                    "code_signing_identifier": "com.avast.browser",
-                    "code_signing_team_identifier": "6H4HRTU5E3"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Avira Secure Browser",
-            "short_name": "Avira Secure Browser",
-            "supported_platforms": [
-                "Mac",
-                "Windows"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.avira.browser",
-                    "code_signing_identifier": "com.avira.browser",
-                    "code_signing_team_identifier": "8DP7YP837J"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "AVG Secure Browser",
-            "short_name": "AVG Secure Browser",
-            "supported_platforms": [
-                "Mac",
-                "Windows"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.avg.browser",
-                    "code_signing_identifier": "com.avg.browser",
-                    "code_signing_team_identifier": "XSJ59WMJBM"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Waterfox",
-            "short_name": "Waterfox",
-            "supported_platforms": [
-                "Mac",
-                "Windows"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "net.waterfox.waterfox",
-                    "code_signing_identifier": "net.waterfox.waterfox",
-                    "code_signing_team_identifier": "PZWYM7N4GF"
+                    "bundle_identifier": "systems.acon.odin.browser",
+                    "code_signing_identifier": "systems.acon.odin.browser",
+                    "code_signing_team_identifier": "P37H8YFS4S"
                 }
             },
             "supported_store_identifiers": [
@@ -1190,22 +1063,200 @@
             ]
         },
         {
-            "long_name": "Ecosia Browser",
-            "short_name": "Ecosia",
+            "long_name": "Opera",
+            "short_name": "Opera",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.operasoftware.Opera",
+                    "code_signing_identifier": "com.operasoftware.Opera",
+                    "code_signing_team_identifier": "A2P9LX4JPN",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.Opera/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                4,
+                1
+            ]
+        },
+        {
+            "long_name": "Opera Air",
+            "short_name": "Opera Air",
             "supported_platforms": [
                 "Mac",
                 "Windows"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "org.ecosia.browser",
-                    "code_signing_identifier": "org.ecosia.browser",
-                    "code_signing_team_identifier": "33YMRSYD2L",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/EcosiaBrowser/Default/Extensions"
+                    "bundle_identifier": "com.operasoftware.OperaAir",
+                    "code_signing_identifier": "com.operasoftware.OperaAir",
+                    "code_signing_team_identifier": "A2P9LX4JPN",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaAir/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                4,
+                1
+            ]
+        },
+        {
+            "long_name": "Opera Beta",
+            "short_name": "Opera Beta",
+            "supported_platforms": [
+                "Mac",
+                "Windows"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.operasoftware.OperaNext",
+                    "code_signing_identifier": "com.operasoftware.OperaNext",
+                    "code_signing_team_identifier": "A2P9LX4JPN",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaNext/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                4,
+                1
+            ]
+        },
+        {
+            "long_name": "Opera Developer",
+            "short_name": "Opera Developer",
+            "supported_platforms": [
+                "Mac",
+                "Windows"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.operasoftware.OperaDeveloper",
+                    "code_signing_identifier": "com.operasoftware.OperaDeveloper",
+                    "code_signing_team_identifier": "A2P9LX4JPN",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaDeveloper/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                4,
+                1
+            ]
+        },
+        {
+            "long_name": "Opera GX",
+            "short_name": "Opera GX",
+            "supported_platforms": [
+                "Mac",
+                "Windows"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.operasoftware.OperaGX",
+                    "code_signing_identifier": "com.operasoftware.OperaGX",
+                    "code_signing_team_identifier": "A2P9LX4JPN",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaGX/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                4,
+                1
+            ]
+        },
+        {
+            "long_name": "Opera Neon",
+            "short_name": "Opera Neon",
+            "supported_platforms": [
+                "Mac",
+                "Windows"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.operasoftware.OperaNeon",
+                    "code_signing_identifier": "com.operasoftware.OperaNeon",
+                    "code_signing_team_identifier": "A2P9LX4JPN",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaNeon/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                4,
+                1
+            ]
+        },
+        {
+            "long_name": "Opera Neon Developer",
+            "short_name": "Opera Neon Developer",
+            "supported_platforms": [
+                "Mac",
+                "Windows"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.operasoftware.OperaNeonDeveloper",
+                    "code_signing_identifier": "com.operasoftware.OperaNeonDeveloper",
+                    "code_signing_team_identifier": "A2P9LX4JPN",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.operasoftware.OperaNeonDeveloper/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                4,
+                1
+            ]
+        },
+        {
+            "long_name": "Orbit Browser",
+            "short_name": "Orbit",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.zak-noble-clarke.Orbit",
+                    "code_signing_identifier": "com.zak-noble-clarke.Orbit",
+                    "code_signing_team_identifier": "H2X57PJPJ6",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Orbit/Extensions"
                 }
             },
             "supported_store_identifiers": [
                 1
+            ]
+        },
+        {
+            "long_name": "Orion Browser by Kagi",
+            "short_name": "Orion",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.kagi.kagimacOS",
+                    "code_signing_identifier": "com.kagi.kagimacOS",
+                    "code_signing_team_identifier": "TFVG979488",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Orion/Defaults/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1,
+                3
+            ]
+        },
+        {
+            "long_name": "Orion Browser by Kagi Release Candidate",
+            "short_name": "Orion RC",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.kagi.kagimacOS.RC",
+                    "code_signing_identifier": "com.kagi.kagimacOS.RC",
+                    "code_signing_team_identifier": "TFVG979488",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Orion RC/Defaults/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1,
+                3
             ]
         },
         {
@@ -1245,64 +1296,6 @@
             ]
         },
         {
-            "long_name": "Shift Browser",
-            "short_name": "Shift",
-            "supported_platforms": [
-                "Mac",
-                "Windows"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.shift.browser",
-                    "code_signing_identifier": "com.shift.browser",
-                    "code_signing_team_identifier": "TYR24A9JU5",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Shift/Browser/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Flow Browser",
-            "short_name": "Flow",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "dev.iamevan.flow",
-                    "code_signing_identifier": "dev.iamevan.flow",
-                    "code_signing_team_identifier": "LP64XSF5PS",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Flow/Profiles/main/Extensions/crx"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Glide Browser",
-            "short_name": "Glide",
-            "supported_platforms": [
-                "Mac",
-                "Windows",
-                "Linux"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "app.glide-browser.glide",
-                    "code_signing_identifier": "app.glide-browser.glide",
-                    "code_signing_team_identifier": "M3M9SSHSKB"
-                }
-            },
-            "supported_store_identifiers": [
-                3
-            ]
-        },
-        {
             "long_name": "Polypane",
             "short_name": "Polypane",
             "supported_platforms": [
@@ -1323,17 +1316,17 @@
             ]
         },
         {
-            "long_name": "Tabbit Browser",
-            "short_name": "Tabbit Browser",
+            "long_name": "Quark",
+            "short_name": "Quark",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.tab-browser.Tabbit",
-                    "code_signing_identifier": "com.tab-browser.Tabbit",
-                    "code_signing_team_identifier": "2DE8QTFYGR",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Tabbit Browser/Default/Extensions"
+                    "bundle_identifier": "com.quark.desktop",
+                    "code_signing_identifier": "com.quark.desktop",
+                    "code_signing_team_identifier": "6TFXDT6MK5",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Quark/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -1341,17 +1334,17 @@
             ]
         },
         {
-            "long_name": "Tabbit",
-            "short_name": "Tabbit",
+            "long_name": "Semperine",
+            "short_name": "Semperine",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.tabbit-ai.Tabbit",
-                    "code_signing_identifier": "com.tabbit-ai.Tabbit",
-                    "code_signing_team_identifier": "2DE8QTFYGR",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Tabbit/Default/Extensions"
+                    "bundle_identifier": "app.semperine.browser",
+                    "code_signing_identifier": "app.semperine.browser",
+                    "code_signing_team_identifier": "SHRL3ZHNB6",
+                    "extensions_install_path_relative_to_user_library_directory": "Containers/app.semperine.browser/Data/Library/Application Support/Semperine/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -1359,17 +1352,18 @@
             ]
         },
         {
-            "long_name": "Bowser",
-            "short_name": "Bowser",
+            "long_name": "Shift Browser",
+            "short_name": "Shift",
             "supported_platforms": [
-                "Mac"
+                "Mac",
+                "Windows"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "me.bnfy.bowser",
-                    "code_signing_identifier": "me.bnfy.bowser",
-                    "code_signing_team_identifier": "XYGUCY4498",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Bowser/Extensions"
+                    "bundle_identifier": "com.shift.browser",
+                    "code_signing_identifier": "com.shift.browser",
+                    "code_signing_team_identifier": "TYR24A9JU5",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Shift/Browser/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -1377,17 +1371,16 @@
             ]
         },
         {
-            "long_name": "Linen Browser",
-            "short_name": "Linen",
+            "long_name": "Sintra Browser",
+            "short_name": "Sintra",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.kavoye.Linen",
-                    "code_signing_identifier": "com.kavoye.Linen",
-                    "code_signing_team_identifier": "T8677WC8DG",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Linen/Extensions"
+                    "bundle_identifier": "space.sintra.SintraBrowser",
+                    "code_signing_identifier": "space.sintra.SintraBrowser",
+                    "code_signing_team_identifier": "846Q9P34LY"
                 }
             },
             "supported_store_identifiers": [
@@ -1396,16 +1389,16 @@
             ]
         },
         {
-            "long_name": "TinyWeb",
-            "short_name": "TinyWeb",
+            "long_name": "SpaceDesk",
+            "short_name": "SpaceDesk",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.tableplus.TinyWeb",
-                    "code_signing_identifier": "com.tableplus.TinyWeb",
-                    "code_signing_team_identifier": "3X57WP8E8V"
+                    "bundle_identifier": "studio.eluxx.spacedesk.webkit",
+                    "code_signing_identifier": "studio.eluxx.spacedesk.webkit",
+                    "code_signing_team_identifier": "BL6GXVZ5P9"
                 }
             },
             "supported_store_identifiers": [
@@ -1413,51 +1406,16 @@
             ]
         },
         {
-            "long_name": "Yab",
-            "short_name": "Yab",
+            "long_name": "Strawberry Browser",
+            "short_name": "Strawberry",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "dev.serafim.fast",
-                    "code_signing_identifier": "dev.serafim.fast",
-                    "code_signing_team_identifier": "25UG4QYN9F"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Kumo",
-            "short_name": "Kumo",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "app.kumo.browser",
-                    "code_signing_identifier": "app.kumo.browser",
-                    "code_signing_team_identifier": "PV65ZWXCWX",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Kumo/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Cobble",
-            "short_name": "Cobble",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.ignacio.cobble",
-                    "code_signing_identifier": "com.ignacio.cobble",
-                    "code_signing_team_identifier": "KNMMQQRY56"
+                    "bundle_identifier": "com.mirror-browser",
+                    "code_signing_identifier": "com.mirror-browser",
+                    "code_signing_team_identifier": "Z895KMMM67"
                 }
             },
             "supported_store_identifiers": [
@@ -1484,17 +1442,17 @@
             ]
         },
         {
-            "long_name": "Ardia",
-            "short_name": "Ardia",
+            "long_name": "Tabbit",
+            "short_name": "Tabbit",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.ardia.browser",
-                    "code_signing_identifier": "com.ardia.browser",
-                    "code_signing_team_identifier": "U5L5T3NGVV",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.ardia.browser/Chromium/Default/Extensions"
+                    "bundle_identifier": "com.tabbit-ai.Tabbit",
+                    "code_signing_identifier": "com.tabbit-ai.Tabbit",
+                    "code_signing_team_identifier": "2DE8QTFYGR",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Tabbit/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -1502,17 +1460,17 @@
             ]
         },
         {
-            "long_name": "Ace",
-            "short_name": "Ace",
+            "long_name": "Tabbit Browser",
+            "short_name": "Tabbit Browser",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "org.ace.Ace",
-                    "code_signing_identifier": "org.ace.Ace",
-                    "code_signing_team_identifier": "A7UW8WWF8H",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Ace/Default/Extensions"
+                    "bundle_identifier": "com.tab-browser.Tabbit",
+                    "code_signing_identifier": "com.tab-browser.Tabbit",
+                    "code_signing_team_identifier": "2DE8QTFYGR",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Tabbit Browser/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -1520,17 +1478,18 @@
             ]
         },
         {
-            "long_name": "Orbit Browser",
-            "short_name": "Orbit",
+            "long_name": "Tencent QQ Browser",
+            "short_name": "QQ Browser",
             "supported_platforms": [
-                "Mac"
+                "Mac",
+                "Windows",
+                "Linux"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.zak-noble-clarke.Orbit",
-                    "code_signing_identifier": "com.zak-noble-clarke.Orbit",
-                    "code_signing_team_identifier": "H2X57PJPJ6",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Orbit/Extensions"
+                    "bundle_identifier": "com.tencent.qqbrowserappmac",
+                    "code_signing_identifier": "com.tencent.qqbrowserappmac",
+                    "code_signing_team_identifier": "88L2Q4487U"
                 }
             },
             "supported_store_identifiers": [
@@ -1538,17 +1497,16 @@
             ]
         },
         {
-            "long_name": "Lunar Eclipse",
-            "short_name": "Lunar Eclipse",
+            "long_name": "TinyWeb",
+            "short_name": "TinyWeb",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.danielhanna.TabCurrent",
-                    "code_signing_identifier": "com.danielhanna.TabCurrent",
-                    "code_signing_team_identifier": "649AB9DG84",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/TabCurrent/Extensions"
+                    "bundle_identifier": "com.tableplus.TinyWeb",
+                    "code_signing_identifier": "com.tableplus.TinyWeb",
+                    "code_signing_team_identifier": "3X57WP8E8V"
                 }
             },
             "supported_store_identifiers": [
@@ -1556,16 +1514,39 @@
             ]
         },
         {
-            "long_name": "Arch",
-            "short_name": "Arch",
+            "long_name": "ungoogled-chromium",
+            "short_name": "ungoogled-chromium",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "org.chromium.Chromium",
+                    "code_signing_identifier": "io.ungoogled-software.ungoogled-chromium",
+                    "code_signing_team_identifier": "B9A88FL5XJ",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Chromium/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1,
+                2,
+                4
+            ]
+        },
+        {
+            "long_name": "Vertical",
+            "short_name": "Vertical",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "xyz.taeyoon.arch",
-                    "code_signing_identifier": "xyz.taeyoon.arch",
-                    "code_signing_team_identifier": "877MTHCKJX"
+                    "bundle_identifier": "com.vertical.webkit",
+                    "code_signing_identifier": "com.vertical.webkit",
+                    "code_signing_team_identifier": "Z32S5H52U9",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Vertical WebKit/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -1573,17 +1554,17 @@
             ]
         },
         {
-            "long_name": "Cra",
-            "short_name": "Cra",
+            "long_name": "Vivaldi",
+            "short_name": "Vivaldi",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "dk.kildahl.cra",
-                    "code_signing_identifier": "dk.kildahl.cra",
-                    "code_signing_team_identifier": "673A7J2J54",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Cra/Chromium/Default/Extensions"
+                    "bundle_identifier": "com.vivaldi.Vivaldi",
+                    "code_signing_identifier": "com.vivaldi.Vivaldi",
+                    "code_signing_team_identifier": "4XF3XNRN6Y",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Vivaldi/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -1591,16 +1572,17 @@
             ]
         },
         {
-            "long_name": "SpaceDesk",
-            "short_name": "SpaceDesk",
+            "long_name": "Vivaldi Snapshot",
+            "short_name": "Vivaldi Snapshot",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "studio.eluxx.spacedesk.webkit",
-                    "code_signing_identifier": "studio.eluxx.spacedesk.webkit",
-                    "code_signing_team_identifier": "BL6GXVZ5P9"
+                    "bundle_identifier": "com.vivaldi.Vivaldi.snapshot",
+                    "code_signing_identifier": "com.vivaldi.Vivaldi.snapshot",
+                    "code_signing_team_identifier": "4XF3XNRN6Y",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Vivaldi Snapshot/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -1608,85 +1590,37 @@
             ]
         },
         {
-            "long_name": "Arx",
-            "short_name": "Arx",
+            "long_name": "Waterfox",
+            "short_name": "Waterfox",
             "supported_platforms": [
-                "Mac"
+                "Mac",
+                "Windows"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "dev.capturecontext.arx",
-                    "code_signing_identifier": "dev.capturecontext.arx",
-                    "code_signing_team_identifier": "2G6994VMW4"
+                    "bundle_identifier": "net.waterfox.waterfox",
+                    "code_signing_identifier": "net.waterfox.waterfox",
+                    "code_signing_team_identifier": "PZWYM7N4GF"
                 }
             },
             "supported_store_identifiers": [
-                1
+                3
             ]
         },
         {
-            "long_name": "Apara Browser",
-            "short_name": "Apara",
+            "long_name": "Wavebox",
+            "short_name": "Wavebox",
             "supported_platforms": [
-                "Mac"
+                "Mac",
+                "Windows",
+                "Linux"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "com.apara.browser",
-                    "code_signing_identifier": "com.apara.browser",
-                    "code_signing_team_identifier": "KFCTR2U63S",
-                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Apara Browser/Default/Extensions"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Aether",
-            "short_name": "Aether",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.alvinyeboah.Aether",
-                    "code_signing_identifier": "com.alvinyeboah.Aether",
-                    "code_signing_team_identifier": "MZM9W85QWW"
-                }
-            },
-            "supported_store_identifiers": [
-
-            ]
-        },
-        {
-            "long_name": "Dew",
-            "short_name": "Dew",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.dewbrowser.macos",
-                    "code_signing_identifier": "com.dewbrowser.macos",
-                    "code_signing_team_identifier": "KCPV2SWSWP"
-                }
-            },
-            "supported_store_identifiers": [
-                1
-            ]
-        },
-        {
-            "long_name": "Strawberry Browser",
-            "short_name": "Strawberry",
-            "supported_platforms": [
-                "Mac"
-            ],
-            "platform_specific_information": {
-                "Mac": {
-                    "bundle_identifier": "com.mirror-browser",
-                    "code_signing_identifier": "com.mirror-browser",
-                    "code_signing_team_identifier": "Z895KMMM67"
+                    "bundle_identifier": "com.bookry.wavebox",
+                    "code_signing_identifier": "com.bookry.wavebox",
+                    "code_signing_team_identifier": "4259LE8SU5",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/WaveboxApp/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
@@ -1711,17 +1645,16 @@
             ]
         },
         {
-            "long_name": "Semperine",
-            "short_name": "Semperine",
+            "long_name": "Yab",
+            "short_name": "Yab",
             "supported_platforms": [
                 "Mac"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "app.semperine.browser",
-                    "code_signing_identifier": "app.semperine.browser",
-                    "code_signing_team_identifier": "SHRL3ZHNB6",
-                    "extensions_install_path_relative_to_user_library_directory": "Containers/app.semperine.browser/Data/Library/Application Support/Semperine/Extensions"
+                    "bundle_identifier": "dev.serafim.fast",
+                    "code_signing_identifier": "dev.serafim.fast",
+                    "code_signing_team_identifier": "25UG4QYN9F"
                 }
             },
             "supported_store_identifiers": [
@@ -1729,20 +1662,105 @@
             ]
         },
         {
-            "long_name": "Sintra Browser",
-            "short_name": "Sintra",
+            "long_name": "Yandex Browser",
+            "short_name": "Yandex Browser",
             "supported_platforms": [
-                "Mac"
+                "Mac",
+                "Windows",
+                "Linux"
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "space.sintra.SintraBrowser",
-                    "code_signing_identifier": "space.sintra.SintraBrowser",
-                    "code_signing_team_identifier": "846Q9P34LY"
+                    "bundle_identifier": "ru.yandex.desktop.yandex-browser",
+                    "code_signing_identifier": "ru.yandex.desktop.yandex-browser",
+                    "code_signing_team_identifier": "477EAT77S3",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Yandex/YandexBrowser/Default/Extensions"
                 }
             },
             "supported_store_identifiers": [
                 1,
+                4
+            ]
+        },
+        {
+            "long_name": "Yandex Browser Beta",
+            "short_name": "Yandex Browser Beta",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "ru.yandex.desktop.yandex-browser",
+                    "code_signing_identifier": "ru.yandex.desktop.yandex-browser",
+                    "code_signing_team_identifier": "477EAT77S3",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Yandex/YandexBrowser/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1,
+                4
+            ]
+        },
+        {
+            "long_name": "Yandex Browser Canary",
+            "short_name": "Yandex Browser Canary",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "ru.yandex.desktop.yandex-browser",
+                    "code_signing_identifier": "ru.yandex.desktop.yandex-browser",
+                    "code_signing_team_identifier": "477EAT77S3",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Yandex/YandexBrowser SxS/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1,
+                4
+            ]
+        },
+        {
+            "long_name": "Yandex Browser Dev",
+            "short_name": "Yandex Browser Dev",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "ru.yandex.desktop.yandex-browser",
+                    "code_signing_identifier": "ru.yandex.desktop.yandex-browser",
+                    "code_signing_team_identifier": "477EAT77S3",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Yandex/YandexBrowser Dev/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1,
+                4
+            ]
+        },
+        {
+            "long_name": "Zen Browser",
+            "short_name": "Zen",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "app.zen-browser.zen",
+                    "code_signing_identifier": "app.zen-browser.zen",
+                    "code_signing_team_identifier": "9V5K9TP787"
+                }
+            },
+            "supported_store_identifiers": [
                 3
             ]
         }
