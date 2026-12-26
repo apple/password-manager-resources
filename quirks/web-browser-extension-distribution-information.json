@@ -370,6 +370,24 @@
             ]
         },
         {
+            "long_name": "BrowserOS neo",
+            "short_name": "BrowserOS neo",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.browseros.BrowserClaw",
+                    "code_signing_identifier": "com.browseros.BrowserClaw",
+                    "code_signing_team_identifier": "8YMKWU47S5",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/BrowserClaw/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
             "long_name": "Vivaldi",
             "short_name": "Vivaldi",
             "supported_platforms": [
@@ -1395,6 +1413,340 @@
             ]
         },
         {
+            "long_name": "Yab",
+            "short_name": "Yab",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "dev.serafim.fast",
+                    "code_signing_identifier": "dev.serafim.fast",
+                    "code_signing_team_identifier": "25UG4QYN9F"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Kumo",
+            "short_name": "Kumo",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "app.kumo.browser",
+                    "code_signing_identifier": "app.kumo.browser",
+                    "code_signing_team_identifier": "PV65ZWXCWX",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Kumo/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Cobble",
+            "short_name": "Cobble",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.ignacio.cobble",
+                    "code_signing_identifier": "com.ignacio.cobble",
+                    "code_signing_team_identifier": "KNMMQQRY56"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Sval",
+            "short_name": "Sval",
+            "supported_platforms": [
+                "Mac",
+                "Windows",
+                "Linux"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "app.sval.sval",
+                    "code_signing_identifier": "app.sval.sval",
+                    "code_signing_team_identifier": "WN6TRJ4H8P"
+                }
+            },
+            "supported_store_identifiers": [
+                3
+            ]
+        },
+        {
+            "long_name": "Ardia",
+            "short_name": "Ardia",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.ardia.browser",
+                    "code_signing_identifier": "com.ardia.browser",
+                    "code_signing_team_identifier": "U5L5T3NGVV",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/com.ardia.browser/Chromium/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Ace",
+            "short_name": "Ace",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "org.ace.Ace",
+                    "code_signing_identifier": "org.ace.Ace",
+                    "code_signing_team_identifier": "A7UW8WWF8H",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Ace/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Orbit Browser",
+            "short_name": "Orbit",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.zak-noble-clarke.Orbit",
+                    "code_signing_identifier": "com.zak-noble-clarke.Orbit",
+                    "code_signing_team_identifier": "H2X57PJPJ6",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Orbit/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Lunar Eclipse",
+            "short_name": "Lunar Eclipse",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.danielhanna.TabCurrent",
+                    "code_signing_identifier": "com.danielhanna.TabCurrent",
+                    "code_signing_team_identifier": "649AB9DG84",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/TabCurrent/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Arch",
+            "short_name": "Arch",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "xyz.taeyoon.arch",
+                    "code_signing_identifier": "xyz.taeyoon.arch",
+                    "code_signing_team_identifier": "877MTHCKJX"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Cra",
+            "short_name": "Cra",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "dk.kildahl.cra",
+                    "code_signing_identifier": "dk.kildahl.cra",
+                    "code_signing_team_identifier": "673A7J2J54",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Cra/Chromium/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "SpaceDesk",
+            "short_name": "SpaceDesk",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "studio.eluxx.spacedesk.webkit",
+                    "code_signing_identifier": "studio.eluxx.spacedesk.webkit",
+                    "code_signing_team_identifier": "BL6GXVZ5P9"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Arx",
+            "short_name": "Arx",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "dev.capturecontext.arx",
+                    "code_signing_identifier": "dev.capturecontext.arx",
+                    "code_signing_team_identifier": "2G6994VMW4"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Apara Browser",
+            "short_name": "Apara",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.apara.browser",
+                    "code_signing_identifier": "com.apara.browser",
+                    "code_signing_team_identifier": "KFCTR2U63S",
+                    "extensions_install_path_relative_to_user_library_directory": "Application Support/Apara Browser/Default/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Aether",
+            "short_name": "Aether",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.alvinyeboah.Aether",
+                    "code_signing_identifier": "com.alvinyeboah.Aether",
+                    "code_signing_team_identifier": "MZM9W85QWW"
+                }
+            },
+            "supported_store_identifiers": [
+
+            ]
+        },
+        {
+            "long_name": "Dew",
+            "short_name": "Dew",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.dewbrowser.macos",
+                    "code_signing_identifier": "com.dewbrowser.macos",
+                    "code_signing_team_identifier": "KCPV2SWSWP"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Strawberry Browser",
+            "short_name": "Strawberry",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "com.mirror-browser",
+                    "code_signing_identifier": "com.mirror-browser",
+                    "code_signing_team_identifier": "Z895KMMM67"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Wren Browser",
+            "short_name": "Wren",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "dev.multibox.wren",
+                    "code_signing_identifier": "dev.multibox.wren",
+                    "code_signing_team_identifier": "LP64XSF5PS"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Semperine",
+            "short_name": "Semperine",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "app.semperine.browser",
+                    "code_signing_identifier": "app.semperine.browser",
+                    "code_signing_team_identifier": "SHRL3ZHNB6",
+                    "extensions_install_path_relative_to_user_library_directory": "Containers/app.semperine.browser/Data/Library/Application Support/Semperine/Extensions"
+                }
+            },
+            "supported_store_identifiers": [
+                1
+            ]
+        },
+        {
+            "long_name": "Sintra Browser",
+            "short_name": "Sintra",
+            "supported_platforms": [
+                "Mac"
+            ],
+            "platform_specific_information": {
+                "Mac": {
+                    "bundle_identifier": "space.sintra.SintraBrowser",
+                    "code_signing_identifier": "space.sintra.SintraBrowser",
+                    "code_signing_team_identifier": "846Q9P34LY"
+                }
+            },
+            "supported_store_identifiers": [
+                1,
+                3
+            ]
+        },
+        {
             "long_name": "Cornel Tabs",
             "short_name": "Cornel Tabs",
             "supported_platforms": [
@@ -1402,13 +1754,13 @@
             ],
             "platform_specific_information": {
                 "Mac": {
-                    "bundle_identifier": "pro.cornel.tenzor.native",
-                    "code_signing_identifier": "pro.cornel.tenzor.native",
+                    "bundle_identifier": "pro.cornel.tabs.cornel-tabs",
+                    "code_signing_identifier": "pro.cornel.tabs.cornel-tabs",
                     "code_signing_team_identifier": "DWVW33HUD4"
                 }
             },
             "supported_store_identifiers": [
-                1
+                3
             ]
         }
     ]

@@ -104,8 +104,8 @@ class PatternRegexpToPasswordRulesConverter {
             return null;
         }
 
-        if (this.#containsUnsupportedAlphanumericRange(charClassMatch[1])) {
-            console.warn("PatternRegexpToPasswordRulesConverter: Main character class contains an unsupported alphanumeric range");
+        if (this.#containsUnsupportedRange(charClassMatch[1])) {
+            console.warn("PatternRegexpToPasswordRulesConverter: Main character class contains an unsupported range");
             console.warn("Pattern:", regexp);
             return null;
         }
@@ -196,7 +196,7 @@ class PatternRegexpToPasswordRulesConverter {
                 }
             }
 
-            if (this.#containsUnsupportedAlphanumericRange(lookahead)) {
+            if (this.#containsUnsupportedRange(lookahead)) {
                 return false;
             }
 
@@ -212,27 +212,63 @@ class PatternRegexpToPasswordRulesConverter {
     }
 
     /**
-     * Check for alphanumeric ranges the converter cannot represent exactly
+     * Check for ranges the converter cannot represent exactly
+     *
+     * Only a-z, A-Z and 0-9 map onto Password Rules named classes. Any other range
+     * (for example [!-~], which means all 94 printable characters) has no equivalent,
+     * and converting it member-by-member would emit just the two endpoints plus the
+     * literal '-': '[!-~]' would become '[-!~]', silently shrinking a 94-character
+     * alphabet to 3. Such patterns are rejected rather than mis-converted.
      * @private
      */
-    static #containsUnsupportedAlphanumericRange(charClass) {
+    static #containsUnsupportedRange(charClass) {
         const supportedRanges = new Set(["a-z", "A-Z", "0-9"]);
-        const isAlphanumeric = (character) => /[a-zA-Z0-9]/.test(character);
 
-        for (let index = 0; index < charClass.length; ++index) {
+        let index = 0;
+        // The kind of the previous member: "atom" (a character, which can start a
+        // range), "classEscape" (\d, \w, or \s, which can't), "range" (a completed
+        // range), or "union" (a class escape, a '-', and the character after it).
+        let previousMember = null;
+
+        while (index < charClass.length) {
+            // An escape is a single member, so "\-" is a literal dash.
             if (charClass[index] === "\\" && index + 1 < charClass.length) {
-                ++index;
+                previousMember = /[dDwWsS]/.test(charClass[index + 1]) ? "classEscape" : "atom";
+                index += 2;
                 continue;
             }
 
-            const range = charClass.substring(index, index + 3);
-            if (range.length === 3 && range[1] === "-" && isAlphanumeric(range[0]) && isAlphanumeric(range[2])) {
-                if (!supportedRanges.has(range)) {
-                    return true;
+            // A '-' is a range operator only between two members: as the first or last
+            // character of a class, or right after a completed range, it is a literal '-'.
+            if (charClass[index] === "-" && index > 0 && index + 1 < charClass.length) {
+                if (previousMember === "atom") {
+                    const range = charClass[index - 1] + "-" + charClass[index + 1];
+                    if (!supportedRanges.has(range)) {
+                        return true;
+                    }
+
+                    index += 2;
+                    previousMember = "range";
+                    continue;
                 }
 
-                index += 2;
+                // "\d-x" is the union of \d, '-', and 'x', not a range.
+                if (previousMember === "classEscape") {
+                    index += charClass[index + 1] === "\\" ? 3 : 2;
+                    previousMember = "union";
+                    continue;
+                }
+
+                // A '-' right after that union is literal too ("[\d-A-Z]" means digits,
+                // '-', 'A', and 'Z'), but the class parsing below would still read "A-Z"
+                // as a range, so reject the pattern rather than widen it.
+                if (previousMember === "union") {
+                    return true;
+                }
             }
+
+            previousMember = "atom";
+            ++index;
         }
 
         return false;

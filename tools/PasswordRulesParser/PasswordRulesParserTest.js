@@ -48,6 +48,16 @@ function describeRules(rules)
     return rules.map(describeRule);
 }
 
+// Turns parsed rules back into a rule string with the parser's own toString(), so the
+// output can be parsed again.
+function serializeRules(rules)
+{
+    return rules.map((rule) => {
+        let value = Array.isArray(rule.value) ? rule.value.map(String).join(", ") : rule.value;
+        return `${rule.name}: ${value};`;
+    }).join(" ");
+}
+
 // MARK: Character-class construction helpers (for canonicalization tests)
 
 function charactersInRange(first, last)
@@ -99,6 +109,7 @@ class PasswordRulesParserTest {
         this.testParsingRulesInternal();
         this.testCanonicalizingCharacterClasses();
         this.testParsingPasswordRules();
+        this.testRoundTrippingPasswordRules();
 
         if (this.failures === 0) {
             console.log(`All ${this.total} tests passed.`);
@@ -152,6 +163,9 @@ class PasswordRulesParserTest {
             { input: "1;", offset: 0, expected: 1 },
             { input: "12;", offset: 1, expected: 2 },
             { input: "abc1234;", offset: 3, expected: 1234 },
+            { input: "12 ", offset: 0, expected: 12 },
+            { input: "12 ;", offset: 0, expected: 12 },
+            { input: "1 2", offset: 0, expected: null },
             { input: "9007199254740991", offset: 0, expected: 9007199254740991 }
         ];
 
@@ -333,6 +347,11 @@ class PasswordRulesParserTest {
             },
             { input: "minlength: 12", expected: [{ name: "minlength", value: 12 }] },
             { input: "minlength:        12", expected: [{ name: "minlength", value: 12 }] },
+            { input: "minlength: 12 ", expected: [{ name: "minlength", value: 12 }] },
+            {
+                input: "minlength: 12 ; maxlength: 73 ;",
+                expected: [{ name: "minlength", value: 12 }, { name: "maxlength", value: 73 }]
+            },
             {
                 input: "minlength: 12; maxlength: 73",
                 expected: [{ name: "minlength", value: 12 }, { name: "maxlength", value: 73 }]
@@ -374,11 +393,19 @@ class PasswordRulesParserTest {
                 input: [custom(UPPERCASE), custom(DIGITS), custom(LOWERCASE), custom(SPECIAL)],
                 expected: ["ascii-printable"]
             },
-            { name: "unicode passes through", input: [named("unicode")], expected: ["unicode"] }
+            { name: "unicode passes through", input: [named("unicode")], expected: ["unicode"] },
+            { name: "custom special including dash collapses to named", input: [custom(SPECIAL)], expected: ["special"] },
+            // A '-' leads the whole custom class, ahead of letters and digits that
+            // don't form a complete named class.
+            { name: "dash leads partial uppercase", input: [custom(["A", "-", "B", "!"])], expected: ["[-AB!]"] },
+            { name: "dash leads partial lowercase", input: [custom(["a", "b", "-"])], expected: ["[-ab]"] },
+            { name: "dash leads partial digits", input: [custom(["0", "-", "!"])], expected: ["[-0!]"] },
+            { name: "dash and close bracket with partial letters", input: [custom(["]", "a", "-"])], expected: ["[-a]]"] },
+            { name: "dash with complete uppercase", input: [named("upper"), custom(["-", "a"])], expected: ["upper", "[-a]"] }
         ];
 
         testCases.forEach(({ name, input, expected }) => {
-            let result = _canonicalizedPropertyValues(input, false);
+            let result = _canonicalizedPropertyValues(input);
             this.check(`canonicalize ${name}`, describeValue(result), expected);
         });
     }
@@ -528,6 +555,65 @@ class PasswordRulesParserTest {
                     { name: "minlength", value: 12 },
                     { name: "maxlength", value: 73 }
                 ]
+            },
+            {
+                // If present, a '-' must be the first member of a custom class;
+                // canonicalization hoists it there so the emitted rule still parses on
+                // the next pass.
+                name: "leading dash is kept when canonicalized",
+                input: "allowed: [-!];",
+                expected: [{ name: "allowed", value: ["[-!]"] }]
+            },
+            {
+                name: "leading dash is kept alongside other specials",
+                input: "required: upper; allowed: [-!@#];",
+                expected: [
+                    { name: "required", value: ["upper"] },
+                    { name: "allowed", value: ["upper", "[-!#@]"] }
+                ]
+            },
+            {
+                // If present, a ']' must be the last member; canonicalization hoists it
+                // there.
+                name: "close bracket is moved to the end when canonicalized",
+                input: "allowed: [^\\]];",
+                expected: [{ name: "allowed", value: ["[\\^]]"] }]
+            },
+            {
+                name: "leading dash is kept alongside named classes",
+                input: "required: lower, upper, digit; allowed: [-!#$&+/_?];",
+                expected: [
+                    { name: "required", value: ["upper", "lower", "digit"] },
+                    { name: "allowed", value: ["upper", "lower", "digit", "[-!#$&+/?_]"] }
+                ]
+            },
+            {
+                // Values past Number.MAX_SAFE_INTEGER are ignored instead of being
+                // silently emitted as a different (wrong) number.
+                name: "integer beyond MAX_SAFE_INTEGER is ignored",
+                input: "minlength: 99999999999999999999;",
+                expected: [{ name: "allowed", value: ["ascii-printable"] }]
+            },
+            {
+                name: "maxlength just past MAX_SAFE_INTEGER is ignored",
+                input: "maxlength: 9007199254740993;",
+                expected: [{ name: "allowed", value: ["ascii-printable"] }]
+            },
+            {
+                name: "maxlength at MAX_SAFE_INTEGER is kept",
+                input: "maxlength: 9007199254740991;",
+                expected: [{ name: "allowed", value: ["ascii-printable"] }, { name: "maxlength", value: 9007199254740991 }]
+            },
+            {
+                // An ignored value is not fatal: the statements before and after
+                // it still make it into the parsed rules.
+                name: "rules around an ignored integer are carried forward",
+                input: "required: lower; minlength: 99999999999999999999; max-consecutive: 3;",
+                expected: [
+                    { name: "required", value: ["lower"] },
+                    { name: "allowed", value: ["lower"] },
+                    { name: "max-consecutive", value: 3 }
+                ]
             }
         ];
 
@@ -556,6 +642,34 @@ class PasswordRulesParserTest {
                 describeRules(parsePasswordRules(input)),
                 [{ name: "allowed", value: ["ascii-printable"] }]);
         });
+    }
+
+    // MARK: parsePasswordRules round-tripping
+
+    testRoundTrippingPasswordRules() {
+        console.log("=== Round-Tripping Password Rules Tests ===\n");
+
+        // Feeding the serialized output back in has to produce the same rules, in both
+        // the expanded and the minified output.
+        const inputs = [
+            "allowed: [-!];",
+            "allowed: [-AB!];",
+            "allowed: [-ab];",
+            "allowed: [-0!];",
+            "required: [-A];",
+            "allowed: [-a]];",
+            "required: upper; allowed: [-!@#];",
+            "required: lower, upper, digit; allowed: [-!#$&+/_?];",
+            "required: [-]; allowed: lower, [-_.];"
+        ];
+
+        for (let formatRulesForMinifiedVersion of [false, true]) {
+            inputs.forEach((input) => {
+                let firstSerialization = serializeRules(parsePasswordRules(input, formatRulesForMinifiedVersion));
+                let secondSerialization = serializeRules(parsePasswordRules(firstSerialization, formatRulesForMinifiedVersion));
+                this.check(`round-trip ${formatRulesForMinifiedVersion ? "minified" : "expanded"} ${JSON.stringify(input)}`, secondSerialization, firstSerialization);
+            });
+        }
     }
 }
 

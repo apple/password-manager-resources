@@ -25,14 +25,23 @@ jobs:
           exit 1
         fi
 
-  change-password-urls:
+  json-formatting:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         persist-credentials: false
-    - name: Lint Sort Order
-      run: cat quirks/change-password-URLs.json | sed '1,1d' | sed '$d' | sort -c
+    - name: Set up Ruby
+      uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
+      with:
+        ruby-version: 3.3
+    - name: Lint Sort Order and Formatting
+      run: |
+        ruby tools/autoformat-json-files.rb
+        if ! git diff --exit-code quirks/; then
+          echo "Error: run tools/autoformat-json-files.rb to sort and format the quirks files"
+          exit 1
+        fi
 
   password-rules:
     runs-on: ubuntu-latest
@@ -40,8 +49,6 @@ jobs:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       with:
         persist-credentials: false
-    - name: Lint Sort Order
-      run: cat quirks/password-rules.json | grep "^    \"" | sort -c
     - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
     - name: Lint Rules
       run: node .github/workflows/lint-scripts/password-rules-parse.js
@@ -53,11 +60,9 @@ jobs:
       with:
         persist-credentials: false
     - name: Set up Ruby
-      uses: ruby/setup-ruby@a0102e0972be65f351c307e2d64b9314a57c8073 # v1.324.0
+      uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
       with:
         ruby-version: 3.3
-    - name: Lint Sort Order
-      run: ruby .github/workflows/lint-scripts/websites-shared-credentials-sort-order.rb
     - name: Lint Duplicates
       run: ruby .github/workflows/lint-scripts/websites-shared-credentials-duplicates.rb
 
