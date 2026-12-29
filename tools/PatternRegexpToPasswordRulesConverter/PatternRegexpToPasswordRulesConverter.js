@@ -291,6 +291,17 @@ class PatternRegexpToPasswordRulesConverter {
             return true;
         }
 
+        // The parsers drop alphanumerics that aren't part of a full range, so
+        // '[abcdef0-9]' would convert to 'allowed: digit'. One that a full range in the
+        // class already covers is redundant and stays supported.
+        const expanded = charClass.replace(/\\d/g, "0-9").replace(/\\w/g, "a-zA-Z0-9_");
+        const singles = expanded.replace(/a-z|A-Z|0-9|\\./g, "");
+        const losesCharacters = [["a-z", /[a-z]/], ["A-Z", /[A-Z]/], ["0-9", /[0-9]/]]
+            .some(([range, member]) => member.test(singles) && !expanded.includes(range));
+        if (losesCharacters) {
+            return true;
+        }
+
         // An escape whose payload is alphanumeric is removed by the alphanumeric cleanup
         // in the parsers before escapes are unescaped, leaving a bare backslash that is
         // emitted as a literal: '[a-zA-Z0-9\s]' converts to 'allowed: ..., [\]'.
@@ -417,10 +428,7 @@ class PatternRegexpToPasswordRulesConverter {
      * @private
      */
     static #normalizeCharacterClass(charClass) {
-        // First, unescape \] to just ]
-        const unescaped = charClass.replace(/\\\]/g, "]");
-
-        let chars = unescaped.split("");
+        let chars = charClass.split("");
         let hasHyphen = false;
         let hasCloseBracket = false;
         let otherChars = [];
