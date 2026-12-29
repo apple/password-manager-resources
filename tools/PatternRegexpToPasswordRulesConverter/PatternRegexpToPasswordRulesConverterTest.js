@@ -282,6 +282,16 @@ class PatternRegexpToPasswordRulesConverterTest {
                 name: "Full ranges beside a literal hyphen",
                 regexp: "^[a-zxA-Z-y]{8,}$",
                 expected: "allowed: lower, upper, [-]; minlength: 8;"
+            },
+            {
+                name: "Letters listed one by one beside a full range are rejected",
+                regexp: "^[abcdef0-9]{8,32}$",
+                expected: null
+            },
+            {
+                name: "Escaped backslash before an escaped close bracket",
+                regexp: "^[a-z\\\\\\]]{8,20}$",
+                expected: "allowed: lower, [\\]]; minlength: 8; maxlength: 20;"
             }
         ];
 
